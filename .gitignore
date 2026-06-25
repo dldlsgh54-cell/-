@@ -1,0 +1,7 @@
+.flow-browser-profile/
+__pycache__/
+*.pyc
+.flow-batch-state*.json
+flow_gui_state.yaml
+generated-images/
+.venv/

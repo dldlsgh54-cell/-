@@ -1,0 +1,43 @@
+flow_url: "https://labs.google/fx/tools/flow"
+excel_path: "prompts.xlsx"
+output_dir: "generated-images"
+
+browser:
+  profile_dir: ".flow-browser-profile"
+  headless: false
+  slow_mo_ms: 80
+  executable_path: null
+
+prompts:
+  sheet: null
+  mode: "english_cells"
+  column: "A"
+  start_row: 1
+  all_cells_order: "row"
+
+generation:
+  timeout_minutes: 12
+  delay_between_prompts_seconds: 2
+  resume_state_path: ".flow-batch-state.json"
+
+selectors:
+  # This Flow screen uses the prompt box with "무엇을 만들고 싶으신가요?".
+  # Leave create_button empty unless the arrow button cannot be clicked automatically.
+  prompt_input: null
+  create_button: null
+  download_button: null
+
+fallback_text:
+  create_buttons:
+    - "arrow_forward"
+    - "Send"
+    - "Submit"
+    - "Create"
+    - "Generate"
+    - "생성"
+    - "만들기"
+  download_buttons:
+    - "Download"
+    - "다운로드"
+    - "Save"
+    - "저장"
